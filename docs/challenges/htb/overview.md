@@ -26,3 +26,4 @@ The struggle is the point.
 | [Netmon](netmon.md) | Easy | Windows | Completed |
 | [Devel](devel.md) | Easy | Windows | Completed |
 | [Connected](connected.md) | Easy | Linux | Completed |
+| [Spindle](spindle.md) | Easy | Linux | Completed |

@@ -48,6 +48,7 @@ description: List of my plans for future write ups and general project ideas.
 ??? info
     Trying to keep a brief history and show of what the newest pages are.  
 
+- Spindle HTB box completed (2026-12)
 - Adding "Publishing Workflow" (2026-11)
 - Connected HTB box completed (2026-09)
 - Schtasks deep-dive completed with practice (2026-08)

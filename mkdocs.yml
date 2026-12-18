@@ -147,6 +147,7 @@ nav:
       - Netmon: challenges/htb/netmon.md
       - Devel: challenges/htb/devel.md
       - Connected: challenges/htb/connected.md
+      - Spindle: challenges/htb/spindle.md
     - THM:
       - Overview: challenges/thm/overview.md
       - Billing: challenges/thm/billing.md
